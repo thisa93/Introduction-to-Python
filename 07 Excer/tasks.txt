@@ -1,0 +1,14 @@
+1. Write a function to convert temperature from celsius to Faranit
+    C/5 = (f-32)9
+
+2. Write a function to count how many times each digit appears: (Digit frquescy count) for given number.
+3. Write a function to print all prime numbers between given range
+4. Write a function to print fibonacci numbers for given range.
+5. Write a function to check the given 2 strings are palindrom or not.
+6. Method-Based Calculator Engine
+    Create separate methods for:
+        Addition
+        Subtraction
+        Multiplication
+        Division
+    Then use a loop-driven menu to run the calculator.
